@@ -1,0 +1,23 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# System & IDE files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Unignore output deliverables required by assignment
+!outputs/*.png
